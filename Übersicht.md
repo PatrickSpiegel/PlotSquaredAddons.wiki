@@ -1,1 +1,1 @@
-Welcome to the PlotSquaredAddons wiki!
+### PlotSquared Addons
